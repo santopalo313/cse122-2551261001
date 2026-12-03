@@ -1,0 +1,86 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Times New Roman", serif;
+    background-color: #white;
+    padding: 24px;
+}
+
+.container {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.content {
+    background-color: #faf3e0;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    min-height: 297px;
+}
+
+.food-image {
+    width: 30%;
+    text-align: center;
+}
+
+.food-image img {
+    width: 100%;
+    max-width: 180px;
+    height: auto;
+}
+
+.food-table {
+    width: 70%;
+}
+
+.food-table h2 {
+    color: #e65100;
+    text-align: center;
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    font-size: 13px;
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.08);
+}
+
+thead {
+    background-color: #e65100;
+    color: white;
+}
+
+th {
+    padding: 6px 10px;
+    text-align: left;
+}
+
+td {
+    padding: 5px 10px;
+    border-bottom: 1px solid #e8e2d8;
+}
+
+th:first-child,
+td:first-child {
+    width: 50px;
+    text-align: center;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #faf7f1;
+}
+
+tbody tr:nth-child(odd) {
+    background-color: #ffffff;
+}
+
