@@ -1,0 +1,107 @@
+:root {
+  --page: #fffdf8;
+  --orange: #E65100;
+  --green: #2E7D32;
+  --green-bg: #f4fbf4;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+img {
+  max-width: 100%;
+}
+
+.site-footer {
+  padding: 12px;
+  text-align: center;
+  font-size: 12px;
+  opacity: 0.75;
+}
+
+body {
+  background: var(--page);
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.7;
+  padding: 0 12px;
+}
+
+article {
+  max-width: 900px;
+  margin: 24px auto;
+}
+
+h1 {
+  color: var(--orange);
+  font-size: 30px;
+  line-height: 1.3;
+  margin: 0;
+}
+
+h1 span {
+  display: block;
+  font-size: 0.6em;
+  font-weight: 400;
+}
+
+.cot-bai {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+  text-align: justify;
+}
+
+.cot-bai p:first-of-type::first-letter {
+  float: left;
+  color: var(--orange);
+  font-size: 3rem;
+  font-weight: bold;
+  line-height: 1;
+  margin-right: 6px;
+}
+
+figure {
+  margin: 16px 0;
+}
+
+figure img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.hop-phu {
+  border: 2px solid var(--green);
+  background: var(--green-bg);
+  border-radius: 8px;
+  padding: 16px 20px;
+  margin-top: 20px;
+}
+
+.hop-phu h2 {
+  color: var(--green);
+  font-style: italic;
+  font-size: 18px;
+  margin: 0;
+}
+
+.hop-phu ul {
+  columns: 2;
+  column-gap: 32px;
+}
+
+@media (max-width: 640px) {
+  .cot-bai {
+    grid-template-columns: 1fr;
+  }
+
+  .hop-phu ul {
+    columns: 1;
+  }
+}
