@@ -1,0 +1,72 @@
+:root {
+  --gold: #C9A227;
+  --orange: #E07B00;
+  --red: #C62828;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+img {
+  max-width: 100%;
+}
+
+.site-footer {
+  padding: 12px;
+  text-align: center;
+  font-size: 12px;
+  opacity: 0.75;
+}
+
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.7;
+  padding: 0 12px;
+}
+
+.bai-viet {
+  max-width: 880px;
+  margin: 30px auto;
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.bai-viet img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+  color: var(--gold);
+  font-size: 28px;
+  margin: 0 0 12px;
+  text-shadow: 1px 1px 0 #fff, 2px 2px 4px rgba(0, 0, 0, 0.25);
+}
+
+.noi-dung {
+  border: 2px dashed var(--orange);
+  border-radius: 8px;
+  padding: 20px;
+  text-align: justify;
+}
+
+.nhan-do {
+  color: var(--red);
+  font-weight: 700;
+}
+
+@media (max-width: 700px) {
+  .bai-viet {
+    grid-template-columns: 1fr;
+  }
+}
