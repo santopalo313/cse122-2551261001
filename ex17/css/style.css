@@ -1,0 +1,106 @@
+:root {
+  --page: #fff7ed;
+  --card: #FFFFFF;
+  --border: #fed7aa;
+  --orange: #c2410c;
+  --muted: #6b7280;
+  --input: #d1d5db;
+  --red: #dc2626;
+  --red-bg: #fef2f2;
+  --green: #16a34a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+img {
+  max-width: 100%;
+}
+
+.site-footer {
+  padding: 12px;
+  text-align: center;
+  font-size: 12px;
+  opacity: 0.75;
+}
+
+.the-dk {
+  background: var(--card);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.1);
+  margin: 30px auto;
+  max-width: 560px;
+  padding: 24px;
+  border: 1px solid var(--border);
+}
+
+body {
+  background: var(--page);
+  padding: 0 12px;
+}
+
+h1 {
+  color: var(--orange);
+  font-size: 22px;
+  margin: 0;
+}
+
+.sub {
+  color: var(--muted);
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  font-size: 14px;
+  margin: 10px 0 6px;
+}
+
+input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 2px solid var(--input);
+  border-radius: 8px;
+}
+
+input.loi {
+  border-color: var(--red);
+  background: var(--red-bg);
+}
+
+input.ok {
+  border-color: var(--green);
+  background: var(--card);
+}
+
+.tb {
+  min-height: 18px;
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+.tb.loi {
+  color: var(--red);
+}
+
+.tb.ok {
+  color: var(--green);
+}
+
+button {
+  width: 100%;
+  margin-top: 12px;
+  padding: 12px;
+  background: var(--orange);
+  color: var(--card);
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+}
