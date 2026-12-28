@@ -1,0 +1,100 @@
+:root {
+  --page: #0b1020;
+  --white: #FFFFFF;
+  --body: #111827;
+  --screen: #022c22;
+  --screen-text: #4ade80;
+  --num: #25313f;
+  --blue: #0d6efd;
+  --green: #16a34a;
+  --red: #dc2626;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+img {
+  max-width: 100%;
+}
+
+.site-footer {
+  padding: 12px;
+  text-align: center;
+  font-size: 12px;
+  opacity: 0.75;
+}
+
+body {
+  background: var(--page);
+  color: var(--white);
+  padding: 30px 12px 0;
+}
+
+.may-tinh {
+  max-width: 320px;
+  margin: 0 auto;
+  background: var(--body);
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+.man-hinh {
+  background: var(--screen);
+  color: var(--screen-text);
+  font-family: "Courier New", monospace;
+  text-align: right;
+  border-radius: 10px;
+  padding: 12px;
+  margin-bottom: 14px;
+  overflow-wrap: anywhere;
+}
+
+.phep-tinh {
+  min-height: 20px;
+}
+
+.ket-qua {
+  font-size: 34px;
+}
+
+.luoi-phim {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 9px;
+}
+
+button {
+  border: 0;
+  border-radius: 8px;
+  padding: 16px 0;
+  font-size: 18px;
+  color: var(--white);
+  cursor: pointer;
+}
+
+.so {
+  background: var(--num);
+}
+
+.op {
+  background: var(--blue);
+}
+
+.bang {
+  background: var(--green);
+}
+
+.xoa {
+  background: var(--red);
+}
+
+.rong {
+  grid-column: span 2;
+}
