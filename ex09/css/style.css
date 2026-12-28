@@ -1,0 +1,115 @@
+:root {
+  --page: #eef2f8;
+  --card: #FFFFFF;
+  --blue: #1565C0;
+  --blue-dark: #0d3f7a;
+  --rule: #e3ebf5;
+  --chip: #e3f0ff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+img {
+  max-width: 100%;
+}
+
+.site-footer {
+  padding: 12px;
+  text-align: center;
+  font-size: 12px;
+  opacity: 0.75;
+}
+
+.the-cv {
+  background: var(--card);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.1);
+  margin: 30px auto;
+  max-width: 860px;
+  display: grid;
+  grid-template-columns: 280px 1fr;
+}
+
+body {
+  background: var(--page);
+  padding: 0 12px;
+}
+
+.cot-trai {
+  background: linear-gradient(180deg, var(--blue), var(--blue-dark));
+  color: var(--card);
+  text-align: center;
+  padding: 24px 18px;
+}
+
+.avatar {
+  width: 110px;
+  height: 110px;
+  margin: 0 auto;
+  border-radius: 50%;
+  background: var(--card);
+  color: var(--blue);
+  font-size: 38px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cot-trai h1 {
+  font-size: 20px;
+  margin: 16px 0 4px;
+}
+
+.cot-trai ul {
+  list-style: none;
+  padding: 0;
+  text-align: left;
+  font-size: 13px;
+  line-height: 2;
+}
+
+.cot-trai a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.cot-phai {
+  padding: 24px 28px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.cot-phai h3 {
+  color: var(--blue);
+  border-bottom: 2px solid var(--rule);
+  padding-bottom: 4px;
+}
+
+.ky-nang {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.ky-nang span {
+  background: var(--chip);
+  color: var(--blue-dark);
+  border-radius: 999px;
+  padding: 5px 14px;
+  font-size: 13px;
+}
+
+@media (max-width: 640px) {
+  .the-cv {
+    grid-template-columns: 1fr;
+  }
+}
